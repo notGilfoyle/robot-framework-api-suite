@@ -1,0 +1,9 @@
+robotframework
+robotframework-requests
+robotframework-jsonlibrary
+robotframework-pabot
+allure-robotframework
+faker
+jsonschema
+requests
+tenacity
